@@ -1,7 +1,7 @@
 # Welcome to the BioFoV wiki!
 This wiki works as some sort of a user manual for BioFoV.
 
-## [User manual](use)
+## [User manual](User Manual)
 Here you will find instructions for usage of the program.
 
 ## [Development manual](develop)
