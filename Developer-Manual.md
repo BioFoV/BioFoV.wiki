@@ -1,8 +1,8 @@
 # Building
-## Install dependencies.
-This project was developed in Ubuntu and Debian alike, so it should be pretty simple to build it there.
+The following build instructions are targeted at Debianlike distros, this includes Ubuntu, Mint, and derivatives.
 
-To build for windows you will need mingw32.
+## Install dependencies.
+To build BioFoV for windows you will need gcc-mingw-w64-i686.
 
 ## Build the project.
  * Clone the repo
