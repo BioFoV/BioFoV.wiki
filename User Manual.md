@@ -1,5 +1,4 @@
 # Setup
-The project is freely distributed, but for now, since there is download page, leave a comment on issue [this issue](https://github.com/mamoit/BioFoV/issues/1) so I can sen you the program.
 
 ## Micro$oft Window$
 Unzip the zip file and run the `BioFoV.exe`, that simple.
