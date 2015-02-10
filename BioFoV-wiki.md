@@ -1,4 +1,3 @@
-# Welcome to the BioFoV wiki!
 This wiki works as some sort of a user manual for BioFoV.
 
 ## [User manual](User Manual)
