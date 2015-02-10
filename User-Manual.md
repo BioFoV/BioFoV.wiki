@@ -2,6 +2,7 @@
 to the usage of BioFoV here, if not, open an issue with the subject you want
 to see documented.
 If you are really feeling brave feel free to propose changes to this wiki :sunglasses:
-## [Setup](Setup)
-## [Features](Features)
-## [Reporting Bugs](Issues)
+
+1. [Setup](Setup)
+2. [Features](Features) (the how to manual)
+3. [Reporting Bugs](Issues)
