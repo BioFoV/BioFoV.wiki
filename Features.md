@@ -1,5 +1,3 @@
-# Features
-
 These are the main features implemented on the program.
 If you notice something missing or wrong here (related to the latest release),
 please report it [here](https://github.com/BioFoV/BioFoV/issues/new?labels=documentation).
