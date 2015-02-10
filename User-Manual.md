@@ -1,4 +1,3 @@
-# User Manual
 You should be able to find everything related to the usage of BioFoV here, if not,
 open an issue with the subject you want to see documented.
 If you are really feeling brave feel free to propose changes to this wiki :sunglasses:
