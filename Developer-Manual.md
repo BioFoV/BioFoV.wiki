@@ -8,10 +8,17 @@ The best way to check which are those it to take a look at the project's [travis
 here is a list of the current dependencies in non-formated text for easy copy paste:
 ```
 # For building
-gcc-mingw-w64-i686
-g++-mingw-w64-i686
-binutils-mingw-w64-i686
-g++-4.8
+mingw-w64
+make
+pkg-config
+git
+wget
+build-essential
+libxcb1-dev
+libx11-dev
+yasm
+cmake
+zip
 # For documentation
 doxygen
 graphviz
